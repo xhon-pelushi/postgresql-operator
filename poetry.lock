@@ -1865,7 +1865,7 @@ optional = false
 python-versions = ">=3.8,<4.0"
 groups = ["main", "integration"]
 files = [
-    {file = "ba47bba06f10820d70174544e96f5f333bad5c29.tar.gz", hash = "sha256:fc7dd3255e37bcd1d0ef1d17f6fdf791d652aa73a1cb62363f1ca0dc88deaeff"},
+    {file = "bc9d02488d2a3a2d947d3c028a88a3fca9f5d5f7.tar.gz", hash = "sha256:e22df93656e19104d09c6032e0963bd8b720de79b50a83c1e49ac89ff9c336ee"},
 ]
 
 [package.dependencies]
@@ -1894,7 +1894,7 @@ vm = ["charmlibs-snap (>=1.0.1) ; python_version >= \"3.12\"", "charmlibs-system
 
 [package.source]
 type = "url"
-url = "https://github.com/canonical/postgresql-single-kernel-library/archive/ba47bba06f10820d70174544e96f5f333bad5c29.tar.gz"
+url = "https://github.com/canonical/postgresql-single-kernel-library/archive/bc9d02488d2a3a2d947d3c028a88a3fca9f5d5f7.tar.gz"
 
 [[package]]
 name = "prompt-toolkit"
@@ -3224,4 +3224,4 @@ h11 = ">=0.16.0,<1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4.0"
-content-hash = "ce7a5783451ef0debdc0e9c64e7b5edfb69d8a28ad9a24970540bbcd7b3641bd"
+content-hash = "cc00f20cf127e1c10cc14ff9392c907b1324138f508ccc0865c6ac3b0e80bb63"
