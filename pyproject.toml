@@ -21,7 +21,7 @@ charm-refresh = "^3.1.0.2"
 charmlibs-snap = "^1.0.1"
 charmlibs-systemd = "^1.0.0.post0"
 charmlibs-interfaces-tls-certificates = "^1.10.0"
-postgresql-charms-single-kernel = {url = "https://github.com/canonical/postgresql-single-kernel-library/archive/1b50565c52ea73532572ed2e07c0d7beac020207.tar.gz", extras = ["postgresql", "vm"]}
+postgresql-charms-single-kernel = {url = "https://github.com/canonical/postgresql-single-kernel-library/archive/ba47bba06f10820d70174544e96f5f333bad5c29.tar.gz", extras = ["postgresql", "vm"]}
 
 [tool.poetry.group.charm-libs.dependencies]
 # data_platform_libs/v0/data_interfaces.py
@@ -76,7 +76,7 @@ allure-pytest-default-results = "^0.1.4"
 tomli = "^2.4.1"
 tomli-w = "^1.2.0"
 pysyncobj = "*"
-postgresql-charms-single-kernel = {url = "https://github.com/canonical/postgresql-single-kernel-library/archive/1b50565c52ea73532572ed2e07c0d7beac020207.tar.gz", extras = ["postgresql", "vm"]}
+postgresql-charms-single-kernel = {url = "https://github.com/canonical/postgresql-single-kernel-library/archive/ba47bba06f10820d70174544e96f5f333bad5c29.tar.gz", extras = ["postgresql", "vm"]}
 
 [tool.poetry.group.build-refresh-version]
 optional = true
