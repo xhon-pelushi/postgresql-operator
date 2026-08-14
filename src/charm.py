@@ -23,13 +23,9 @@ from pathlib import Path
 from typing import Any, Literal, get_args
 from urllib.parse import urlparse
 
-import charm_refresh
-import ops.log
-
 # First platform-specific import, will fail on wrong architecture
 try:
-    import psycopg2
-    import psycopg2.errors
+    import charm_refresh
 except ModuleNotFoundError:
     from ops.main import main
     from single_kernel_postgresql.utils.arch import (
@@ -44,6 +40,9 @@ except ModuleNotFoundError:
         main(WrongArchitectureWarningCharm)
     raise
 
+import ops.log
+import psycopg2
+import psycopg2.errors
 import tomli
 from charmlibs import snap
 from charms.data_platform_libs.v0.data_interfaces import DataPeerData, DataPeerUnitData
